@@ -1,0 +1,2668 @@
+{
+  "metadata": {
+    "title": "Listado de alias de los distritos municipales de la República Dominicana",
+    "description": "Este archivo contiene un listado de los distritos municipales de la República Dominicana junto con sus alias y códigos. La primera aparición de cada DM_ID corresponde al nombre oficial/canónico.",
+    "author": "Daniel E. de la Rosa",
+    "source": "División Territorial 2021 - Oficina Nacional de Estadística (ONE)",
+    "dateCreated": "2026-02-19",
+    "dateModified": "2026-02-19",
+    "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+    "tags": [
+      "distritos municipales",
+      "alias",
+      "república dominicana"
+    ],
+    "spatialCoverage": "República Dominicana",
+    "temporalCoverage": "2026 - Presente"
+  },
+  "data": [
+    {
+      "DM_ID": "000000",
+      "DM_NAME": "_NA_"
+    },
+    {
+      "DM_ID": "010101",
+      "DM_NAME": "Distrito Nacional"
+    },
+    {
+      "DM_ID": "020101",
+      "DM_NAME": "Azua"
+    },
+    {
+      "DM_ID": "020102",
+      "DM_NAME": "Barro Arriba"
+    },
+    {
+      "DM_ID": "020102",
+      "DM_NAME": "Barro Arriba (D. M.)"
+    },
+    {
+      "DM_ID": "020103",
+      "DM_NAME": "Las Barías-La Estancia"
+    },
+    {
+      "DM_ID": "020103",
+      "DM_NAME": "Las Barías-La Estancia (D. M.)"
+    },
+    {
+      "DM_ID": "020103",
+      "DM_NAME": "Las Barías"
+    },
+    {
+      "DM_ID": "020103",
+      "DM_NAME": "La Estancia"
+    },
+    {
+      "DM_ID": "020104",
+      "DM_NAME": "Los Jovillos"
+    },
+    {
+      "DM_ID": "020104",
+      "DM_NAME": "Los Jovillos (D. M.)"
+    },
+    {
+      "DM_ID": "020105",
+      "DM_NAME": "Puerto Viejo"
+    },
+    {
+      "DM_ID": "020105",
+      "DM_NAME": "Puerto Viejo (D. M.)"
+    },
+    {
+      "DM_ID": "020106",
+      "DM_NAME": "Barreras"
+    },
+    {
+      "DM_ID": "020106",
+      "DM_NAME": "Barreras (D. M.)"
+    },
+    {
+      "DM_ID": "020107",
+      "DM_NAME": "Doña Emma Balaguer Viuda Vallejo"
+    },
+    {
+      "DM_ID": "020107",
+      "DM_NAME": "Doña Emma Balaguer Viuda Vallejo (D. M.)"
+    },
+    {
+      "DM_ID": "020107",
+      "DM_NAME": "Doña Emma Balaguer"
+    },
+    {
+      "DM_ID": "020108",
+      "DM_NAME": "Clavellina"
+    },
+    {
+      "DM_ID": "020108",
+      "DM_NAME": "Clavellina (D. M.)"
+    },
+    {
+      "DM_ID": "020109",
+      "DM_NAME": "Las Lomas"
+    },
+    {
+      "DM_ID": "020109",
+      "DM_NAME": "Las Lomas (D. M.)"
+    },
+    {
+      "DM_ID": "020201",
+      "DM_NAME": "Las Charcas"
+    },
+    {
+      "DM_ID": "020202",
+      "DM_NAME": "Palmar De Ocoa"
+    },
+    {
+      "DM_ID": "020202",
+      "DM_NAME": "Palmar De Ocoa (D. M.)"
+    },
+    {
+      "DM_ID": "020301",
+      "DM_NAME": "Las Yayas De Viajama"
+    },
+    {
+      "DM_ID": "020302",
+      "DM_NAME": "Villarpando"
+    },
+    {
+      "DM_ID": "020302",
+      "DM_NAME": "Villarpando (D. M.)"
+    },
+    {
+      "DM_ID": "020303",
+      "DM_NAME": "Hato Nuevo Cortés"
+    },
+    {
+      "DM_ID": "020303",
+      "DM_NAME": "Hato Nuevo Cortés (D. M.)"
+    },
+    {
+      "DM_ID": "020401",
+      "DM_NAME": "Padre Las Casas"
+    },
+    {
+      "DM_ID": "020402",
+      "DM_NAME": "Las Lagunas"
+    },
+    {
+      "DM_ID": "020402",
+      "DM_NAME": "Las Lagunas (D. M.)"
+    },
+    {
+      "DM_ID": "020403",
+      "DM_NAME": "La Siembra"
+    },
+    {
+      "DM_ID": "020403",
+      "DM_NAME": "La Siembra (D. M.)"
+    },
+    {
+      "DM_ID": "020404",
+      "DM_NAME": "Monte Bonito"
+    },
+    {
+      "DM_ID": "020404",
+      "DM_NAME": "Monte Bonito (D. M.)"
+    },
+    {
+      "DM_ID": "020405",
+      "DM_NAME": "Los Fríos"
+    },
+    {
+      "DM_ID": "020405",
+      "DM_NAME": "Los Fríos (D. M.)"
+    },
+    {
+      "DM_ID": "020501",
+      "DM_NAME": "Peralta"
+    },
+    {
+      "DM_ID": "020601",
+      "DM_NAME": "Sabana Yegua"
+    },
+    {
+      "DM_ID": "020602",
+      "DM_NAME": "Proyecto 4"
+    },
+    {
+      "DM_ID": "020602",
+      "DM_NAME": "Proyecto 4 (D. M.)"
+    },
+    {
+      "DM_ID": "020603",
+      "DM_NAME": "Ganadero"
+    },
+    {
+      "DM_ID": "020603",
+      "DM_NAME": "Ganadero (D. M.)"
+    },
+    {
+      "DM_ID": "020604",
+      "DM_NAME": "Proyecto 2-C"
+    },
+    {
+      "DM_ID": "020604",
+      "DM_NAME": "Proyecto 2-C (D. M.)"
+    },
+    {
+      "DM_ID": "020701",
+      "DM_NAME": "Pueblo Viejo"
+    },
+    {
+      "DM_ID": "020702",
+      "DM_NAME": "El Rosario"
+    },
+    {
+      "DM_ID": "020702",
+      "DM_NAME": "El Rosario (D. M.)"
+    },
+    {
+      "DM_ID": "020801",
+      "DM_NAME": "Tábara Arriba"
+    },
+    {
+      "DM_ID": "020802",
+      "DM_NAME": "Tábara Abajo"
+    },
+    {
+      "DM_ID": "020802",
+      "DM_NAME": "Tábara Abajo (D. M.)"
+    },
+    {
+      "DM_ID": "020803",
+      "DM_NAME": "Amiama Gómez"
+    },
+    {
+      "DM_ID": "020803",
+      "DM_NAME": "Amiama Gómez (D. M.)"
+    },
+    {
+      "DM_ID": "020804",
+      "DM_NAME": "Los Toros"
+    },
+    {
+      "DM_ID": "020804",
+      "DM_NAME": "Los Toros (D. M.)"
+    },
+    {
+      "DM_ID": "020901",
+      "DM_NAME": "Guayabal"
+    },
+    {
+      "DM_ID": "021001",
+      "DM_NAME": "Estebanía"
+    },
+    {
+      "DM_ID": "030101",
+      "DM_NAME": "Neiba"
+    },
+    {
+      "DM_ID": "030102",
+      "DM_NAME": "El Palmar"
+    },
+    {
+      "DM_ID": "030102",
+      "DM_NAME": "El Palmar  (D. M.)"
+    },
+    {
+      "DM_ID": "030201",
+      "DM_NAME": "Galván"
+    },
+    {
+      "DM_ID": "030202",
+      "DM_NAME": "El Salado"
+    },
+    {
+      "DM_ID": "030202",
+      "DM_NAME": "El Salado (D. M.)"
+    },
+    {
+      "DM_ID": "030301",
+      "DM_NAME": "Tamayo"
+    },
+    {
+      "DM_ID": "030302",
+      "DM_NAME": "Uvilla"
+    },
+    {
+      "DM_ID": "030302",
+      "DM_NAME": "Uvilla (D. M.)"
+    },
+    {
+      "DM_ID": "030303",
+      "DM_NAME": "Santana"
+    },
+    {
+      "DM_ID": "030303",
+      "DM_NAME": "Santana (D. M.)"
+    },
+    {
+      "DM_ID": "030304",
+      "DM_NAME": "Monserrate (Montserrat)"
+    },
+    {
+      "DM_ID": "030304",
+      "DM_NAME": "Monserrate (Montserrat) (D. M.)"
+    },
+    {
+      "DM_ID": "030304",
+      "DM_NAME": "Monserrate"
+    },
+    {
+      "DM_ID": "030304",
+      "DM_NAME": "Montserrat"
+    },
+    {
+      "DM_ID": "030305",
+      "DM_NAME": "Cabeza De Toro"
+    },
+    {
+      "DM_ID": "030305",
+      "DM_NAME": "Cabeza De Toro (D. M.)"
+    },
+    {
+      "DM_ID": "030306",
+      "DM_NAME": "Mena"
+    },
+    {
+      "DM_ID": "030306",
+      "DM_NAME": "Mena (D. M.)"
+    },
+    {
+      "DM_ID": "030307",
+      "DM_NAME": "Santa Bárbara El 6"
+    },
+    {
+      "DM_ID": "030307",
+      "DM_NAME": "Santa Bárbara El 6 (D. M.)"
+    },
+    {
+      "DM_ID": "030401",
+      "DM_NAME": "Villa Jaragua"
+    },
+    {
+      "DM_ID": "030501",
+      "DM_NAME": "Los Ríos"
+    },
+    {
+      "DM_ID": "030502",
+      "DM_NAME": "Las Clavellinas"
+    },
+    {
+      "DM_ID": "030502",
+      "DM_NAME": "Las Clavellinas (D. M.)"
+    },
+    {
+      "DM_ID": "040101",
+      "DM_NAME": "Barahona"
+    },
+    {
+      "DM_ID": "040102",
+      "DM_NAME": "El Cachón"
+    },
+    {
+      "DM_ID": "040102",
+      "DM_NAME": "El Cachón (D. M.)"
+    },
+    {
+      "DM_ID": "040103",
+      "DM_NAME": "La Guázara"
+    },
+    {
+      "DM_ID": "040103",
+      "DM_NAME": "La Guázara (D. M.)"
+    },
+    {
+      "DM_ID": "040104",
+      "DM_NAME": "Villa Central"
+    },
+    {
+      "DM_ID": "040104",
+      "DM_NAME": "Villa Central (D. M.)"
+    },
+    {
+      "DM_ID": "040201",
+      "DM_NAME": "Cabral"
+    },
+    {
+      "DM_ID": "040301",
+      "DM_NAME": "Enriquillo"
+    },
+    {
+      "DM_ID": "040302",
+      "DM_NAME": "Arroyo Dulce"
+    },
+    {
+      "DM_ID": "040302",
+      "DM_NAME": "Arroyo Dulce (D. M.)"
+    },
+    {
+      "DM_ID": "040401",
+      "DM_NAME": "Paraíso"
+    },
+    {
+      "DM_ID": "040402",
+      "DM_NAME": "Los Patos"
+    },
+    {
+      "DM_ID": "040402",
+      "DM_NAME": "Los Patos (D. M.)"
+    },
+    {
+      "DM_ID": "040501",
+      "DM_NAME": "Vicente Noble"
+    },
+    {
+      "DM_ID": "040502",
+      "DM_NAME": "Canoa"
+    },
+    {
+      "DM_ID": "040502",
+      "DM_NAME": "Canoa  (D. M.)"
+    },
+    {
+      "DM_ID": "040503",
+      "DM_NAME": "Quita Coraza"
+    },
+    {
+      "DM_ID": "040503",
+      "DM_NAME": "Quita Coraza (D. M.)"
+    },
+    {
+      "DM_ID": "040504",
+      "DM_NAME": "Fondo Negro"
+    },
+    {
+      "DM_ID": "040504",
+      "DM_NAME": "Fondo Negro (D. M.)"
+    },
+    {
+      "DM_ID": "040601",
+      "DM_NAME": "El Peñón"
+    },
+    {
+      "DM_ID": "040701",
+      "DM_NAME": "La Ciénaga"
+    },
+    {
+      "DM_ID": "040702",
+      "DM_NAME": "Baoruco"
+    },
+    {
+      "DM_ID": "040702",
+      "DM_NAME": "Baoruco (D. M.)"
+    },
+    {
+      "DM_ID": "040801",
+      "DM_NAME": "Fundación"
+    },
+    {
+      "DM_ID": "040802",
+      "DM_NAME": "Pescadería"
+    },
+    {
+      "DM_ID": "040802",
+      "DM_NAME": "Pescadería (D. M.)"
+    },
+    {
+      "DM_ID": "040901",
+      "DM_NAME": "Las Salinas"
+    },
+    {
+      "DM_ID": "040901",
+      "DM_NAME": "Salinas"
+    },
+    {
+      "DM_ID": "041001",
+      "DM_NAME": "Polo"
+    },
+    {
+      "DM_ID": "041101",
+      "DM_NAME": "Jaquimeyes"
+    },
+    {
+      "DM_ID": "041102",
+      "DM_NAME": "Palo Alto"
+    },
+    {
+      "DM_ID": "041102",
+      "DM_NAME": "Palo Alto (D. M.)"
+    },
+    {
+      "DM_ID": "050101",
+      "DM_NAME": "Dajabón"
+    },
+    {
+      "DM_ID": "050102",
+      "DM_NAME": "Cañongo"
+    },
+    {
+      "DM_ID": "050102",
+      "DM_NAME": "Cañongo (D. M.)"
+    },
+    {
+      "DM_ID": "050201",
+      "DM_NAME": "Loma De Cabrera"
+    },
+    {
+      "DM_ID": "050202",
+      "DM_NAME": "Capotillo"
+    },
+    {
+      "DM_ID": "050202",
+      "DM_NAME": "Capotillo (D. M.)"
+    },
+    {
+      "DM_ID": "050203",
+      "DM_NAME": "Santiago De La Cruz"
+    },
+    {
+      "DM_ID": "050203",
+      "DM_NAME": "Santiago De La Cruz (D. M.)"
+    },
+    {
+      "DM_ID": "050301",
+      "DM_NAME": "Partido"
+    },
+    {
+      "DM_ID": "050401",
+      "DM_NAME": "Restauración"
+    },
+    {
+      "DM_ID": "050501",
+      "DM_NAME": "El Pino"
+    },
+    {
+      "DM_ID": "050502",
+      "DM_NAME": "Manuel Bueno"
+    },
+    {
+      "DM_ID": "050502",
+      "DM_NAME": "Manuel Bueno (D. M.)"
+    },
+    {
+      "DM_ID": "060101",
+      "DM_NAME": "San Francisco De Macorís"
+    },
+    {
+      "DM_ID": "060102",
+      "DM_NAME": "La Peña"
+    },
+    {
+      "DM_ID": "060102",
+      "DM_NAME": "La Peña (D. M.)"
+    },
+    {
+      "DM_ID": "060103",
+      "DM_NAME": "Cenoví"
+    },
+    {
+      "DM_ID": "060103",
+      "DM_NAME": "Cenoví (D. M.)"
+    },
+    {
+      "DM_ID": "060104",
+      "DM_NAME": "Jaya"
+    },
+    {
+      "DM_ID": "060104",
+      "DM_NAME": "Jaya (D. M.)"
+    },
+    {
+      "DM_ID": "060105",
+      "DM_NAME": "Presidente Don Antonio Guzmán Fernández"
+    },
+    {
+      "DM_ID": "060105",
+      "DM_NAME": "Presidente Don Antonio Guzmán Fernández (D. M.)"
+    },
+    {
+      "DM_ID": "060105",
+      "DM_NAME": "Antonio Guzmán Fernández"
+    },
+    {
+      "DM_ID": "060105",
+      "DM_NAME": "Guzmán Fernández"
+    },
+    {
+      "DM_ID": "060201",
+      "DM_NAME": "Arenoso"
+    },
+    {
+      "DM_ID": "060202",
+      "DM_NAME": "Las Coles"
+    },
+    {
+      "DM_ID": "060202",
+      "DM_NAME": "Las Coles (D. M.)"
+    },
+    {
+      "DM_ID": "060203",
+      "DM_NAME": "El Aguacate"
+    },
+    {
+      "DM_ID": "060203",
+      "DM_NAME": "El Aguacate (D. M.)"
+    },
+    {
+      "DM_ID": "060301",
+      "DM_NAME": "Castillo"
+    },
+    {
+      "DM_ID": "060401",
+      "DM_NAME": "Pimentel"
+    },
+    {
+      "DM_ID": "060501",
+      "DM_NAME": "Villa Riva"
+    },
+    {
+      "DM_ID": "060502",
+      "DM_NAME": "Agua Santa Del Yuna"
+    },
+    {
+      "DM_ID": "060502",
+      "DM_NAME": "Agua Santa Del Yuna  (D. M.)"
+    },
+    {
+      "DM_ID": "060502",
+      "DM_NAME": "Agua Santa"
+    },
+    {
+      "DM_ID": "060503",
+      "DM_NAME": "Cristo Rey De Guaraguao"
+    },
+    {
+      "DM_ID": "060503",
+      "DM_NAME": "Cristo Rey De Guaraguao (D. M.)"
+    },
+    {
+      "DM_ID": "060503",
+      "DM_NAME": "Cristo Rey"
+    },
+    {
+      "DM_ID": "060504",
+      "DM_NAME": "Las Taranas"
+    },
+    {
+      "DM_ID": "060504",
+      "DM_NAME": "Las Taranas (D. M.)"
+    },
+    {
+      "DM_ID": "060505",
+      "DM_NAME": "Barraquito"
+    },
+    {
+      "DM_ID": "060505",
+      "DM_NAME": "Barraquito (D. M.)"
+    },
+    {
+      "DM_ID": "060601",
+      "DM_NAME": "Las Guáranas"
+    },
+    {
+      "DM_ID": "060701",
+      "DM_NAME": "Eugenio María De Hostos"
+    },
+    {
+      "DM_ID": "060701",
+      "DM_NAME": "Hostos"
+    },
+    {
+      "DM_ID": "060702",
+      "DM_NAME": "Sabana Grande"
+    },
+    {
+      "DM_ID": "060702",
+      "DM_NAME": "Sabana Grande (D. M.)"
+    },
+    {
+      "DM_ID": "070101",
+      "DM_NAME": "Comendador"
+    },
+    {
+      "DM_ID": "070102",
+      "DM_NAME": "Sabana Larga"
+    },
+    {
+      "DM_ID": "070102",
+      "DM_NAME": "Sabana Larga (D. M.)"
+    },
+    {
+      "DM_ID": "070103",
+      "DM_NAME": "Guayabo"
+    },
+    {
+      "DM_ID": "070103",
+      "DM_NAME": "Guayabo  (D. M.)"
+    },
+    {
+      "DM_ID": "070201",
+      "DM_NAME": "Bánica"
+    },
+    {
+      "DM_ID": "070202",
+      "DM_NAME": "Sabana Cruz"
+    },
+    {
+      "DM_ID": "070202",
+      "DM_NAME": "Sabana Cruz (D. M.)"
+    },
+    {
+      "DM_ID": "070203",
+      "DM_NAME": "Sabana Higüero"
+    },
+    {
+      "DM_ID": "070203",
+      "DM_NAME": "Sabana Higüero (D. M.)"
+    },
+    {
+      "DM_ID": "070301",
+      "DM_NAME": "El Llano"
+    },
+    {
+      "DM_ID": "070302",
+      "DM_NAME": "Guanito"
+    },
+    {
+      "DM_ID": "070302",
+      "DM_NAME": "Guanito (D. M.)"
+    },
+    {
+      "DM_ID": "070401",
+      "DM_NAME": "Hondo Valle"
+    },
+    {
+      "DM_ID": "070402",
+      "DM_NAME": "Rancho De La Guardia"
+    },
+    {
+      "DM_ID": "070402",
+      "DM_NAME": "Rancho De La Guardia (D. M.)"
+    },
+    {
+      "DM_ID": "070501",
+      "DM_NAME": "Pedro Santana"
+    },
+    {
+      "DM_ID": "070502",
+      "DM_NAME": "Río Limpio"
+    },
+    {
+      "DM_ID": "070502",
+      "DM_NAME": "Río Limpio (D. M.)"
+    },
+    {
+      "DM_ID": "070601",
+      "DM_NAME": "Juan Santiago"
+    },
+    {
+      "DM_ID": "080101",
+      "DM_NAME": "El Seibo"
+    },
+    {
+      "DM_ID": "080102",
+      "DM_NAME": "Pedro Sánchez"
+    },
+    {
+      "DM_ID": "080102",
+      "DM_NAME": "Pedro Sánchez (D. M.)"
+    },
+    {
+      "DM_ID": "080103",
+      "DM_NAME": "San Francisco-Vicentillo"
+    },
+    {
+      "DM_ID": "080103",
+      "DM_NAME": "San Francisco-Vicentillo (D. M.)"
+    },
+    {
+      "DM_ID": "080103",
+      "DM_NAME": "San Francisco Vicentillo"
+    },
+    {
+      "DM_ID": "080103",
+      "DM_NAME": "Vicentillo"
+    },
+    {
+      "DM_ID": "080104",
+      "DM_NAME": "Santa Lucía"
+    },
+    {
+      "DM_ID": "080104",
+      "DM_NAME": "Santa Lucía (D. M.)"
+    },
+    {
+      "DM_ID": "080201",
+      "DM_NAME": "Miches"
+    },
+    {
+      "DM_ID": "080202",
+      "DM_NAME": "El Cedro"
+    },
+    {
+      "DM_ID": "080202",
+      "DM_NAME": "El Cedro (D. M.)"
+    },
+    {
+      "DM_ID": "080203",
+      "DM_NAME": "La Gina"
+    },
+    {
+      "DM_ID": "080203",
+      "DM_NAME": "La Gina (D. M.)"
+    },
+    {
+      "DM_ID": "090101",
+      "DM_NAME": "Moca"
+    },
+    {
+      "DM_ID": "090102",
+      "DM_NAME": "José Contreras"
+    },
+    {
+      "DM_ID": "090102",
+      "DM_NAME": "José Contreras (D. M.)"
+    },
+    {
+      "DM_ID": "090104",
+      "DM_NAME": "Juan López"
+    },
+    {
+      "DM_ID": "090104",
+      "DM_NAME": "Juan López (D. M.)"
+    },
+    {
+      "DM_ID": "090105",
+      "DM_NAME": "Las Lagunas"
+    },
+    {
+      "DM_ID": "090105",
+      "DM_NAME": "Las Lagunas (D. M.)"
+    },
+    {
+      "DM_ID": "090106",
+      "DM_NAME": "Canca La Reyna"
+    },
+    {
+      "DM_ID": "090106",
+      "DM_NAME": "Canca La Reyna  (D. M.)"
+    },
+    {
+      "DM_ID": "090107",
+      "DM_NAME": "El Higüerito"
+    },
+    {
+      "DM_ID": "090107",
+      "DM_NAME": "El Higüerito (D. M.)"
+    },
+    {
+      "DM_ID": "090108",
+      "DM_NAME": "Monte De La Jagua"
+    },
+    {
+      "DM_ID": "090108",
+      "DM_NAME": "Monte De La Jagua (D. M.)"
+    },
+    {
+      "DM_ID": "090109",
+      "DM_NAME": "La Ortega"
+    },
+    {
+      "DM_ID": "090109",
+      "DM_NAME": "La Ortega (D. M.)"
+    },
+    {
+      "DM_ID": "090201",
+      "DM_NAME": "Cayetano Germosén"
+    },
+    {
+      "DM_ID": "090301",
+      "DM_NAME": "Gaspar Hernández"
+    },
+    {
+      "DM_ID": "090302",
+      "DM_NAME": "Joba Arriba"
+    },
+    {
+      "DM_ID": "090302",
+      "DM_NAME": "Joba Arriba (D. M.)"
+    },
+    {
+      "DM_ID": "090303",
+      "DM_NAME": "Veragua"
+    },
+    {
+      "DM_ID": "090303",
+      "DM_NAME": "Veragua (D. M.)"
+    },
+    {
+      "DM_ID": "090304",
+      "DM_NAME": "Villa Magante"
+    },
+    {
+      "DM_ID": "090304",
+      "DM_NAME": "Villa Magante (D. M.)"
+    },
+    {
+      "DM_ID": "090401",
+      "DM_NAME": "Jamao Al Norte"
+    },
+    {
+      "DM_ID": "090501",
+      "DM_NAME": "San Víctor"
+    },
+    {
+      "DM_ID": "100101",
+      "DM_NAME": "Jimaní"
+    },
+    {
+      "DM_ID": "100102",
+      "DM_NAME": "El Limón"
+    },
+    {
+      "DM_ID": "100102",
+      "DM_NAME": "El Limón (D. M.)"
+    },
+    {
+      "DM_ID": "100103",
+      "DM_NAME": "Boca De Cachón"
+    },
+    {
+      "DM_ID": "100103",
+      "DM_NAME": "Boca De Cachón (D. M.)"
+    },
+    {
+      "DM_ID": "100201",
+      "DM_NAME": "Duvergé"
+    },
+    {
+      "DM_ID": "100202",
+      "DM_NAME": "Vengan A Ver"
+    },
+    {
+      "DM_ID": "100202",
+      "DM_NAME": "Vengan A Ver (D. M.)"
+    },
+    {
+      "DM_ID": "100301",
+      "DM_NAME": "La Descubierta"
+    },
+    {
+      "DM_ID": "100401",
+      "DM_NAME": "Postrer Río"
+    },
+    {
+      "DM_ID": "100402",
+      "DM_NAME": "Guayabal"
+    },
+    {
+      "DM_ID": "100402",
+      "DM_NAME": "Guayabal (D. M.)"
+    },
+    {
+      "DM_ID": "100501",
+      "DM_NAME": "Cristóbal"
+    },
+    {
+      "DM_ID": "100502",
+      "DM_NAME": "Batey 8"
+    },
+    {
+      "DM_ID": "100502",
+      "DM_NAME": "Batey 8 (D. M.)"
+    },
+    {
+      "DM_ID": "100601",
+      "DM_NAME": "Mella"
+    },
+    {
+      "DM_ID": "100602",
+      "DM_NAME": "La Colonia"
+    },
+    {
+      "DM_ID": "100602",
+      "DM_NAME": "La Colonia (D. M.)"
+    },
+    {
+      "DM_ID": "110101",
+      "DM_NAME": "Higüey"
+    },
+    {
+      "DM_ID": "110102",
+      "DM_NAME": "Las Lagunas De Nisibón"
+    },
+    {
+      "DM_ID": "110102",
+      "DM_NAME": "Las Lagunas De Nisibón (D. M.)"
+    },
+    {
+      "DM_ID": "110102",
+      "DM_NAME": "Nisibón"
+    },
+    {
+      "DM_ID": "110103",
+      "DM_NAME": "La Otra Banda"
+    },
+    {
+      "DM_ID": "110103",
+      "DM_NAME": "La Otra Banda (D. M.)"
+    },
+    {
+      "DM_ID": "110104",
+      "DM_NAME": "Verón Punta Cana"
+    },
+    {
+      "DM_ID": "110104",
+      "DM_NAME": "Verón Punta Cana (D. M.)"
+    },
+    {
+      "DM_ID": "110104",
+      "DM_NAME": "Verón"
+    },
+    {
+      "DM_ID": "110104",
+      "DM_NAME": "Punta Cana"
+    },
+    {
+      "DM_ID": "110201",
+      "DM_NAME": "San Rafael Del Yuma"
+    },
+    {
+      "DM_ID": "110201",
+      "DM_NAME": "Yuma"
+    },
+    {
+      "DM_ID": "110202",
+      "DM_NAME": "Boca De Yuma"
+    },
+    {
+      "DM_ID": "110202",
+      "DM_NAME": "Boca De Yuma (D. M.)"
+    },
+    {
+      "DM_ID": "110203",
+      "DM_NAME": "Bayahíbe"
+    },
+    {
+      "DM_ID": "110203",
+      "DM_NAME": "Bayahíbe (D. M.)"
+    },
+    {
+      "DM_ID": "120101",
+      "DM_NAME": "La Romana"
+    },
+    {
+      "DM_ID": "120102",
+      "DM_NAME": "Caleta"
+    },
+    {
+      "DM_ID": "120102",
+      "DM_NAME": "Caleta (D. M.)"
+    },
+    {
+      "DM_ID": "120201",
+      "DM_NAME": "Guaymate"
+    },
+    {
+      "DM_ID": "120301",
+      "DM_NAME": "Villa Hermosa"
+    },
+    {
+      "DM_ID": "120302",
+      "DM_NAME": "Cumayasa"
+    },
+    {
+      "DM_ID": "120302",
+      "DM_NAME": "Cumayasa (D. M.)"
+    },
+    {
+      "DM_ID": "130101",
+      "DM_NAME": "La Vega"
+    },
+    {
+      "DM_ID": "130102",
+      "DM_NAME": "Río Verde Arriba"
+    },
+    {
+      "DM_ID": "130102",
+      "DM_NAME": "Río Verde Arriba (D. M.)"
+    },
+    {
+      "DM_ID": "130103",
+      "DM_NAME": "El Ranchito"
+    },
+    {
+      "DM_ID": "130103",
+      "DM_NAME": "El Ranchito (D. M.)"
+    },
+    {
+      "DM_ID": "130104",
+      "DM_NAME": "Tavera"
+    },
+    {
+      "DM_ID": "130104",
+      "DM_NAME": "Tavera (D. M.)"
+    },
+    {
+      "DM_ID": "130105",
+      "DM_NAME": "Don Juan Rodríguez"
+    },
+    {
+      "DM_ID": "130105",
+      "DM_NAME": "Don Juan Rodríguez (D. M.)"
+    },
+    {
+      "DM_ID": "130201",
+      "DM_NAME": "Constanza"
+    },
+    {
+      "DM_ID": "130202",
+      "DM_NAME": "Tireo"
+    },
+    {
+      "DM_ID": "130202",
+      "DM_NAME": "Tireo (D. M.)"
+    },
+    {
+      "DM_ID": "130203",
+      "DM_NAME": "La Sabina"
+    },
+    {
+      "DM_ID": "130203",
+      "DM_NAME": "La Sabina (D. M.)"
+    },
+    {
+      "DM_ID": "130301",
+      "DM_NAME": "Jarabacoa"
+    },
+    {
+      "DM_ID": "130302",
+      "DM_NAME": "Buena Vista"
+    },
+    {
+      "DM_ID": "130302",
+      "DM_NAME": "Buena Vista (D. M.)"
+    },
+    {
+      "DM_ID": "130303",
+      "DM_NAME": "Manabao"
+    },
+    {
+      "DM_ID": "130303",
+      "DM_NAME": "Manabao (D. M.)"
+    },
+    {
+      "DM_ID": "130401",
+      "DM_NAME": "Jima Abajo"
+    },
+    {
+      "DM_ID": "130402",
+      "DM_NAME": "Rincón"
+    },
+    {
+      "DM_ID": "130402",
+      "DM_NAME": "Rincón (D. M.)"
+    },
+    {
+      "DM_ID": "140101",
+      "DM_NAME": "Nagua"
+    },
+    {
+      "DM_ID": "140102",
+      "DM_NAME": "San José De Matanzas"
+    },
+    {
+      "DM_ID": "140102",
+      "DM_NAME": "San José De Matanzas (D. M.)"
+    },
+    {
+      "DM_ID": "140103",
+      "DM_NAME": "Las Gordas"
+    },
+    {
+      "DM_ID": "140103",
+      "DM_NAME": "Las Gordas (D. M.)"
+    },
+    {
+      "DM_ID": "140104",
+      "DM_NAME": "Arroyo Al Medio"
+    },
+    {
+      "DM_ID": "140104",
+      "DM_NAME": "Arroyo Al Medio (D. M.)"
+    },
+    {
+      "DM_ID": "140201",
+      "DM_NAME": "Cabrera"
+    },
+    {
+      "DM_ID": "140202",
+      "DM_NAME": "Arroyo Salado"
+    },
+    {
+      "DM_ID": "140202",
+      "DM_NAME": "Arroyo Salado (D. M.)"
+    },
+    {
+      "DM_ID": "140203",
+      "DM_NAME": "La Entrada"
+    },
+    {
+      "DM_ID": "140203",
+      "DM_NAME": "La Entrada (D. M.)"
+    },
+    {
+      "DM_ID": "140301",
+      "DM_NAME": "El Factor"
+    },
+    {
+      "DM_ID": "140302",
+      "DM_NAME": "El Pozo"
+    },
+    {
+      "DM_ID": "140302",
+      "DM_NAME": "El Pozo (D. M.)"
+    },
+    {
+      "DM_ID": "140401",
+      "DM_NAME": "Río San Juan"
+    },
+    {
+      "DM_ID": "150101",
+      "DM_NAME": "Monte Cristi"
+    },
+    {
+      "DM_ID": "150201",
+      "DM_NAME": "Castañuelas"
+    },
+    {
+      "DM_ID": "150202",
+      "DM_NAME": "Palo Verde"
+    },
+    {
+      "DM_ID": "150202",
+      "DM_NAME": "Palo Verde  (D. M.)"
+    },
+    {
+      "DM_ID": "150301",
+      "DM_NAME": "Guayubín"
+    },
+    {
+      "DM_ID": "150302",
+      "DM_NAME": "Villa Elisa"
+    },
+    {
+      "DM_ID": "150302",
+      "DM_NAME": "Villa Elisa  (D. M.)"
+    },
+    {
+      "DM_ID": "150303",
+      "DM_NAME": "Hatillo Palma"
+    },
+    {
+      "DM_ID": "150303",
+      "DM_NAME": "Hatillo Palma  (D. M.)"
+    },
+    {
+      "DM_ID": "150304",
+      "DM_NAME": "Cana Chapetón"
+    },
+    {
+      "DM_ID": "150304",
+      "DM_NAME": "Cana Chapetón  (D. M.)"
+    },
+    {
+      "DM_ID": "150401",
+      "DM_NAME": "Las Matas De Santa Cruz"
+    },
+    {
+      "DM_ID": "150501",
+      "DM_NAME": "Pepillo Salcedo"
+    },
+    {
+      "DM_ID": "150502",
+      "DM_NAME": "Santa María"
+    },
+    {
+      "DM_ID": "150502",
+      "DM_NAME": "Santa María  (D. M.)"
+    },
+    {
+      "DM_ID": "150601",
+      "DM_NAME": "Villa Vásquez"
+    },
+    {
+      "DM_ID": "160101",
+      "DM_NAME": "Pedernales"
+    },
+    {
+      "DM_ID": "160102",
+      "DM_NAME": "José Francisco Peña Gómez"
+    },
+    {
+      "DM_ID": "160102",
+      "DM_NAME": "José Francisco Peña Gómez (D. M.)"
+    },
+    {
+      "DM_ID": "160201",
+      "DM_NAME": "Oviedo"
+    },
+    {
+      "DM_ID": "160202",
+      "DM_NAME": "Juancho"
+    },
+    {
+      "DM_ID": "160202",
+      "DM_NAME": "Juancho (D. M.)"
+    },
+    {
+      "DM_ID": "170101",
+      "DM_NAME": "Baní"
+    },
+    {
+      "DM_ID": "170103",
+      "DM_NAME": "Villa Fundación"
+    },
+    {
+      "DM_ID": "170103",
+      "DM_NAME": "Villa Fundación (D. M.)"
+    },
+    {
+      "DM_ID": "170104",
+      "DM_NAME": "Sabana Buey"
+    },
+    {
+      "DM_ID": "170104",
+      "DM_NAME": "Sabana Buey (D. M.)"
+    },
+    {
+      "DM_ID": "170105",
+      "DM_NAME": "Paya"
+    },
+    {
+      "DM_ID": "170105",
+      "DM_NAME": "Paya (D. M.)"
+    },
+    {
+      "DM_ID": "170106",
+      "DM_NAME": "Villa Sombrero"
+    },
+    {
+      "DM_ID": "170106",
+      "DM_NAME": "Villa Sombrero (D. M.)"
+    },
+    {
+      "DM_ID": "170107",
+      "DM_NAME": "El Carretón"
+    },
+    {
+      "DM_ID": "170107",
+      "DM_NAME": "El Carretón (D. M.)"
+    },
+    {
+      "DM_ID": "170108",
+      "DM_NAME": "Catalina"
+    },
+    {
+      "DM_ID": "170108",
+      "DM_NAME": "Catalina (D. M.)"
+    },
+    {
+      "DM_ID": "170109",
+      "DM_NAME": "El Limonal"
+    },
+    {
+      "DM_ID": "170109",
+      "DM_NAME": "El Limonal (D. M.)"
+    },
+    {
+      "DM_ID": "170110",
+      "DM_NAME": "Las Barías"
+    },
+    {
+      "DM_ID": "170110",
+      "DM_NAME": "Las Barías (D. M.)"
+    },
+    {
+      "DM_ID": "170201",
+      "DM_NAME": "Nizao"
+    },
+    {
+      "DM_ID": "170202",
+      "DM_NAME": "Pizarrete"
+    },
+    {
+      "DM_ID": "170202",
+      "DM_NAME": "Pizarrete (D. M.)"
+    },
+    {
+      "DM_ID": "170203",
+      "DM_NAME": "Santana"
+    },
+    {
+      "DM_ID": "170203",
+      "DM_NAME": "Santana (D. M.)"
+    },
+    {
+      "DM_ID": "170301",
+      "DM_NAME": "Matanzas"
+    },
+    {
+      "DM_ID": "180101",
+      "DM_NAME": "San Felipe De Puerto Plata"
+    },
+    {
+      "DM_ID": "180102",
+      "DM_NAME": "Yásica Arriba"
+    },
+    {
+      "DM_ID": "180102",
+      "DM_NAME": "Yásica Arriba  (D. M.)"
+    },
+    {
+      "DM_ID": "180103",
+      "DM_NAME": "Maimón"
+    },
+    {
+      "DM_ID": "180103",
+      "DM_NAME": "Maimón  (D. M.)"
+    },
+    {
+      "DM_ID": "180201",
+      "DM_NAME": "Altamira"
+    },
+    {
+      "DM_ID": "180202",
+      "DM_NAME": "Río Grande"
+    },
+    {
+      "DM_ID": "180202",
+      "DM_NAME": "Río Grande  (D. M.)"
+    },
+    {
+      "DM_ID": "180301",
+      "DM_NAME": "Guananico"
+    },
+    {
+      "DM_ID": "180401",
+      "DM_NAME": "Imbert"
+    },
+    {
+      "DM_ID": "180501",
+      "DM_NAME": "Los Hidalgos"
+    },
+    {
+      "DM_ID": "180502",
+      "DM_NAME": "Navas"
+    },
+    {
+      "DM_ID": "180502",
+      "DM_NAME": "Navas  (D. M.)"
+    },
+    {
+      "DM_ID": "180601",
+      "DM_NAME": "Luperón"
+    },
+    {
+      "DM_ID": "180602",
+      "DM_NAME": "La Isabela"
+    },
+    {
+      "DM_ID": "180602",
+      "DM_NAME": "La Isabela  (D. M.)"
+    },
+    {
+      "DM_ID": "180603",
+      "DM_NAME": "Los Bellosos"
+    },
+    {
+      "DM_ID": "180603",
+      "DM_NAME": "Los Bellosos  (D. M.)"
+    },
+    {
+      "DM_ID": "180604",
+      "DM_NAME": "El Estrecho De Luperón Omar Bross"
+    },
+    {
+      "DM_ID": "180604",
+      "DM_NAME": "El Estrecho De Luperón Omar Bross  (D. M.)"
+    },
+    {
+      "DM_ID": "180604",
+      "DM_NAME": "El Estrecho de Luperón"
+    },
+    {
+      "DM_ID": "180604",
+      "DM_NAME": "El Estrecho"
+    },
+    {
+      "DM_ID": "180701",
+      "DM_NAME": "Sosúa"
+    },
+    {
+      "DM_ID": "180702",
+      "DM_NAME": "Cabarete"
+    },
+    {
+      "DM_ID": "180702",
+      "DM_NAME": "Cabarete (D. M.)"
+    },
+    {
+      "DM_ID": "180703",
+      "DM_NAME": "Sabaneta De Yásica"
+    },
+    {
+      "DM_ID": "180703",
+      "DM_NAME": "Sabaneta De Yásica  (D. M.)"
+    },
+    {
+      "DM_ID": "180801",
+      "DM_NAME": "Villa Isabela"
+    },
+    {
+      "DM_ID": "180802",
+      "DM_NAME": "Estero Hondo"
+    },
+    {
+      "DM_ID": "180802",
+      "DM_NAME": "Estero Hondo (D. M.)"
+    },
+    {
+      "DM_ID": "180803",
+      "DM_NAME": "La Jaiba"
+    },
+    {
+      "DM_ID": "180803",
+      "DM_NAME": "La Jaiba   (D. M.)"
+    },
+    {
+      "DM_ID": "180804",
+      "DM_NAME": "Gualete"
+    },
+    {
+      "DM_ID": "180804",
+      "DM_NAME": "Gualete  (D. M.)"
+    },
+    {
+      "DM_ID": "180901",
+      "DM_NAME": "Villa Montellano"
+    },
+    {
+      "DM_ID": "190101",
+      "DM_NAME": "Salcedo"
+    },
+    {
+      "DM_ID": "190102",
+      "DM_NAME": "Jamao Afuera"
+    },
+    {
+      "DM_ID": "190102",
+      "DM_NAME": "Jamao Afuera (D. M.)"
+    },
+    {
+      "DM_ID": "190201",
+      "DM_NAME": "Tenares"
+    },
+    {
+      "DM_ID": "190202",
+      "DM_NAME": "Blanco"
+    },
+    {
+      "DM_ID": "190202",
+      "DM_NAME": "Blanco (D. M.)"
+    },
+    {
+      "DM_ID": "190301",
+      "DM_NAME": "Villa Tapia"
+    },
+    {
+      "DM_ID": "200101",
+      "DM_NAME": "Samaná"
+    },
+    {
+      "DM_ID": "200102",
+      "DM_NAME": "El Limón"
+    },
+    {
+      "DM_ID": "200102",
+      "DM_NAME": "El Limón  (D. M.)"
+    },
+    {
+      "DM_ID": "200103",
+      "DM_NAME": "Arroyo Barril"
+    },
+    {
+      "DM_ID": "200103",
+      "DM_NAME": "Arroyo Barril (D. M.)"
+    },
+    {
+      "DM_ID": "200104",
+      "DM_NAME": "Las Galeras"
+    },
+    {
+      "DM_ID": "200104",
+      "DM_NAME": "Las Galeras (D. M.)"
+    },
+    {
+      "DM_ID": "200201",
+      "DM_NAME": "Sánchez"
+    },
+    {
+      "DM_ID": "200301",
+      "DM_NAME": "Las Terrenas"
+    },
+    {
+      "DM_ID": "210101",
+      "DM_NAME": "San Cristóbal"
+    },
+    {
+      "DM_ID": "210102",
+      "DM_NAME": "Hato Damas"
+    },
+    {
+      "DM_ID": "210102",
+      "DM_NAME": "Hato Damas (D. M.)"
+    },
+    {
+      "DM_ID": "210103",
+      "DM_NAME": "Hatillo"
+    },
+    {
+      "DM_ID": "210103",
+      "DM_NAME": "Hatillo (D. M.)"
+    },
+    {
+      "DM_ID": "210201",
+      "DM_NAME": "Sabana Grande De Palenque"
+    },
+    {
+      "DM_ID": "210301",
+      "DM_NAME": "Bajos De Haina"
+    },
+    {
+      "DM_ID": "210302",
+      "DM_NAME": "El Carril"
+    },
+    {
+      "DM_ID": "210302",
+      "DM_NAME": "El Carril (D. M.)"
+    },
+    {
+      "DM_ID": "210303",
+      "DM_NAME": "Quita Sueño"
+    },
+    {
+      "DM_ID": "210303",
+      "DM_NAME": "Quita Sueño (D. M.)"
+    },
+    {
+      "DM_ID": "210401",
+      "DM_NAME": "Cambita Garabitos"
+    },
+    {
+      "DM_ID": "210402",
+      "DM_NAME": "Cambita El Pueblecito"
+    },
+    {
+      "DM_ID": "210402",
+      "DM_NAME": "Cambita El Pueblecito (D. M.)"
+    },
+    {
+      "DM_ID": "210501",
+      "DM_NAME": "Villa Altagracia"
+    },
+    {
+      "DM_ID": "210502",
+      "DM_NAME": "San José Del Puerto"
+    },
+    {
+      "DM_ID": "210502",
+      "DM_NAME": "San José Del Puerto (D. M.)"
+    },
+    {
+      "DM_ID": "210503",
+      "DM_NAME": "Medina"
+    },
+    {
+      "DM_ID": "210503",
+      "DM_NAME": "Medina (D. M.)"
+    },
+    {
+      "DM_ID": "210504",
+      "DM_NAME": "La Cuchilla"
+    },
+    {
+      "DM_ID": "210504",
+      "DM_NAME": "La Cuchilla (D. M.)"
+    },
+    {
+      "DM_ID": "210601",
+      "DM_NAME": "Yaguate"
+    },
+    {
+      "DM_ID": "210602",
+      "DM_NAME": "Doña Ana"
+    },
+    {
+      "DM_ID": "210602",
+      "DM_NAME": "Doña Ana (D. M.)"
+    },
+    {
+      "DM_ID": "210701",
+      "DM_NAME": "San Gregorio De Nigua"
+    },
+    {
+      "DM_ID": "210801",
+      "DM_NAME": "Los Cacaos"
+    },
+    {
+      "DM_ID": "220101",
+      "DM_NAME": "San Juan"
+    },
+    {
+      "DM_ID": "220102",
+      "DM_NAME": "Pedro Corto"
+    },
+    {
+      "DM_ID": "220102",
+      "DM_NAME": "Pedro Corto (D. M.)"
+    },
+    {
+      "DM_ID": "220103",
+      "DM_NAME": "Sabaneta"
+    },
+    {
+      "DM_ID": "220103",
+      "DM_NAME": "Sabaneta (D. M.)"
+    },
+    {
+      "DM_ID": "220104",
+      "DM_NAME": "Sabana Alta"
+    },
+    {
+      "DM_ID": "220104",
+      "DM_NAME": "Sabana Alta (D. M.)"
+    },
+    {
+      "DM_ID": "220105",
+      "DM_NAME": "El Rosario"
+    },
+    {
+      "DM_ID": "220105",
+      "DM_NAME": "El Rosario (D. M.)"
+    },
+    {
+      "DM_ID": "220106",
+      "DM_NAME": "Hato Del Padre"
+    },
+    {
+      "DM_ID": "220106",
+      "DM_NAME": "Hato Del Padre (D. M.)"
+    },
+    {
+      "DM_ID": "220107",
+      "DM_NAME": "Guanito"
+    },
+    {
+      "DM_ID": "220107",
+      "DM_NAME": "Guanito (D. M.)"
+    },
+    {
+      "DM_ID": "220108",
+      "DM_NAME": "La Jagua"
+    },
+    {
+      "DM_ID": "220108",
+      "DM_NAME": "La Jagua (D. M.)"
+    },
+    {
+      "DM_ID": "220109",
+      "DM_NAME": "Las Maguanas-Hato Nuevo"
+    },
+    {
+      "DM_ID": "220109",
+      "DM_NAME": "Las Maguanas-Hato Nuevo (D. M.)"
+    },
+    {
+      "DM_ID": "220109",
+      "DM_NAME": "Las Maguanas"
+    },
+    {
+      "DM_ID": "220109",
+      "DM_NAME": "Hato Nuevo"
+    },
+    {
+      "DM_ID": "220110",
+      "DM_NAME": "Las Charcas De María Nova"
+    },
+    {
+      "DM_ID": "220110",
+      "DM_NAME": "Las Charcas De María Nova (D. M.)"
+    },
+    {
+      "DM_ID": "220111",
+      "DM_NAME": "Las Zanjas"
+    },
+    {
+      "DM_ID": "220111",
+      "DM_NAME": "Las Zanjas (D. M.)"
+    },
+    {
+      "DM_ID": "220201",
+      "DM_NAME": "Bohechío"
+    },
+    {
+      "DM_ID": "220202",
+      "DM_NAME": "Arroyo Cano"
+    },
+    {
+      "DM_ID": "220202",
+      "DM_NAME": "Arroyo Cano (D. M.)"
+    },
+    {
+      "DM_ID": "220203",
+      "DM_NAME": "Yaque"
+    },
+    {
+      "DM_ID": "220203",
+      "DM_NAME": "Yaque (D. M.)"
+    },
+    {
+      "DM_ID": "220301",
+      "DM_NAME": "El Cercado"
+    },
+    {
+      "DM_ID": "220302",
+      "DM_NAME": "Derrumbadero"
+    },
+    {
+      "DM_ID": "220302",
+      "DM_NAME": "Derrumbadero (D. M.)"
+    },
+    {
+      "DM_ID": "220303",
+      "DM_NAME": "Batista"
+    },
+    {
+      "DM_ID": "220303",
+      "DM_NAME": "Batista (D. M.)"
+    },
+    {
+      "DM_ID": "220401",
+      "DM_NAME": "Juan De Herrera"
+    },
+    {
+      "DM_ID": "220402",
+      "DM_NAME": "Jínova"
+    },
+    {
+      "DM_ID": "220402",
+      "DM_NAME": "Jínova (D. M.)"
+    },
+    {
+      "DM_ID": "220501",
+      "DM_NAME": "Las Matas De Farfán"
+    },
+    {
+      "DM_ID": "220502",
+      "DM_NAME": "Matayaya"
+    },
+    {
+      "DM_ID": "220502",
+      "DM_NAME": "Matayaya (D. M.)"
+    },
+    {
+      "DM_ID": "220503",
+      "DM_NAME": "Carrera De Yeguas"
+    },
+    {
+      "DM_ID": "220503",
+      "DM_NAME": "Carrera De Yeguas (D. M.)"
+    },
+    {
+      "DM_ID": "220601",
+      "DM_NAME": "Vallejuelo"
+    },
+    {
+      "DM_ID": "220602",
+      "DM_NAME": "Jorjillo"
+    },
+    {
+      "DM_ID": "220602",
+      "DM_NAME": "Jorjillo (D. M.)"
+    },
+    {
+      "DM_ID": "230101",
+      "DM_NAME": "San Pedro De Macorís"
+    },
+    {
+      "DM_ID": "230201",
+      "DM_NAME": "Los Llanos"
+    },
+    {
+      "DM_ID": "230202",
+      "DM_NAME": "El Puerto"
+    },
+    {
+      "DM_ID": "230202",
+      "DM_NAME": "El Puerto (D. M.)"
+    },
+    {
+      "DM_ID": "230203",
+      "DM_NAME": "Gautier"
+    },
+    {
+      "DM_ID": "230203",
+      "DM_NAME": "Gautier (D. M.)"
+    },
+    {
+      "DM_ID": "230301",
+      "DM_NAME": "Ramón Santana"
+    },
+    {
+      "DM_ID": "230401",
+      "DM_NAME": "Consuelo"
+    },
+    {
+      "DM_ID": "230501",
+      "DM_NAME": "Quisqueya"
+    },
+    {
+      "DM_ID": "230601",
+      "DM_NAME": "Guayacanes"
+    },
+    {
+      "DM_ID": "240101",
+      "DM_NAME": "Cotuí"
+    },
+    {
+      "DM_ID": "240102",
+      "DM_NAME": "Quita Sueño"
+    },
+    {
+      "DM_ID": "240102",
+      "DM_NAME": "Quita Sueño (D. M.)"
+    },
+    {
+      "DM_ID": "240103",
+      "DM_NAME": "Caballero"
+    },
+    {
+      "DM_ID": "240103",
+      "DM_NAME": "Caballero (D. M.)"
+    },
+    {
+      "DM_ID": "240104",
+      "DM_NAME": "Comedero Arriba"
+    },
+    {
+      "DM_ID": "240104",
+      "DM_NAME": "Comedero Arriba (D. M.)"
+    },
+    {
+      "DM_ID": "240105",
+      "DM_NAME": "Platanal"
+    },
+    {
+      "DM_ID": "240105",
+      "DM_NAME": "Platanal  (D. M.)"
+    },
+    {
+      "DM_ID": "240106",
+      "DM_NAME": "Zambrana Abajo"
+    },
+    {
+      "DM_ID": "240106",
+      "DM_NAME": "Zambrana Abajo (D. M.)"
+    },
+    {
+      "DM_ID": "240201",
+      "DM_NAME": "Cevicos"
+    },
+    {
+      "DM_ID": "240202",
+      "DM_NAME": "La Cueva"
+    },
+    {
+      "DM_ID": "240202",
+      "DM_NAME": "La Cueva (D. M.)"
+    },
+    {
+      "DM_ID": "240301",
+      "DM_NAME": "Fantino"
+    },
+    {
+      "DM_ID": "240401",
+      "DM_NAME": "La Mata"
+    },
+    {
+      "DM_ID": "240402",
+      "DM_NAME": "La Bija"
+    },
+    {
+      "DM_ID": "240402",
+      "DM_NAME": "La Bija (D. M.)"
+    },
+    {
+      "DM_ID": "240403",
+      "DM_NAME": "Angelina"
+    },
+    {
+      "DM_ID": "240403",
+      "DM_NAME": "Angelina (D. M.)"
+    },
+    {
+      "DM_ID": "240404",
+      "DM_NAME": "Hernando Alonzo"
+    },
+    {
+      "DM_ID": "240404",
+      "DM_NAME": "Hernando Alonzo (D. M.)"
+    },
+    {
+      "DM_ID": "250101",
+      "DM_NAME": "Santiago"
+    },
+    {
+      "DM_ID": "250102",
+      "DM_NAME": "Pedro García"
+    },
+    {
+      "DM_ID": "250102",
+      "DM_NAME": "Pedro García (D. M.)"
+    },
+    {
+      "DM_ID": "250105",
+      "DM_NAME": "La Canela"
+    },
+    {
+      "DM_ID": "250105",
+      "DM_NAME": "La Canela (D. M.)"
+    },
+    {
+      "DM_ID": "250106",
+      "DM_NAME": "San Francisco De Jacagua"
+    },
+    {
+      "DM_ID": "250106",
+      "DM_NAME": "San Francisco De Jacagua  (D. M.)"
+    },
+    {
+      "DM_ID": "250107",
+      "DM_NAME": "Hato Del Yaque"
+    },
+    {
+      "DM_ID": "250107",
+      "DM_NAME": "Hato Del Yaque (D. M.)"
+    },
+    {
+      "DM_ID": "250108",
+      "DM_NAME": "Santiago Oeste"
+    },
+    {
+      "DM_ID": "250108",
+      "DM_NAME": "Santiago Oeste  (D. M.)"
+    },
+    {
+      "DM_ID": "250201",
+      "DM_NAME": "Bisonó"
+    },
+    {
+      "DM_ID": "250301",
+      "DM_NAME": "Jánico"
+    },
+    {
+      "DM_ID": "250302",
+      "DM_NAME": "Juncalito"
+    },
+    {
+      "DM_ID": "250302",
+      "DM_NAME": "Juncalito (D. M.)"
+    },
+    {
+      "DM_ID": "250303",
+      "DM_NAME": "El Caimito"
+    },
+    {
+      "DM_ID": "250303",
+      "DM_NAME": "El Caimito (D. M.)"
+    },
+    {
+      "DM_ID": "250401",
+      "DM_NAME": "Licey Al Medio"
+    },
+    {
+      "DM_ID": "250402",
+      "DM_NAME": "Las Palomas"
+    },
+    {
+      "DM_ID": "250402",
+      "DM_NAME": "Las Palomas  (D. M.)"
+    },
+    {
+      "DM_ID": "250501",
+      "DM_NAME": "San José De Las Matas"
+    },
+    {
+      "DM_ID": "250502",
+      "DM_NAME": "El Rubio"
+    },
+    {
+      "DM_ID": "250502",
+      "DM_NAME": "El Rubio (D. M.)"
+    },
+    {
+      "DM_ID": "250503",
+      "DM_NAME": "La Cuesta"
+    },
+    {
+      "DM_ID": "250503",
+      "DM_NAME": "La Cuesta (D. M.)"
+    },
+    {
+      "DM_ID": "250504",
+      "DM_NAME": "Las Placetas"
+    },
+    {
+      "DM_ID": "250504",
+      "DM_NAME": "Las Placetas (D. M.)"
+    },
+    {
+      "DM_ID": "250601",
+      "DM_NAME": "Tamboril"
+    },
+    {
+      "DM_ID": "250602",
+      "DM_NAME": "Canca La Piedra"
+    },
+    {
+      "DM_ID": "250602",
+      "DM_NAME": "Canca La Piedra (D. M.)"
+    },
+    {
+      "DM_ID": "250701",
+      "DM_NAME": "Villa González"
+    },
+    {
+      "DM_ID": "250702",
+      "DM_NAME": "Palmar Arriba"
+    },
+    {
+      "DM_ID": "250702",
+      "DM_NAME": "Palmar Arriba (D. M.)"
+    },
+    {
+      "DM_ID": "250703",
+      "DM_NAME": "El Limón"
+    },
+    {
+      "DM_ID": "250703",
+      "DM_NAME": "El Limón (D. M.)"
+    },
+    {
+      "DM_ID": "250801",
+      "DM_NAME": "Puñal"
+    },
+    {
+      "DM_ID": "250802",
+      "DM_NAME": "Guayabal"
+    },
+    {
+      "DM_ID": "250802",
+      "DM_NAME": "Guayabal (D. M.)"
+    },
+    {
+      "DM_ID": "250803",
+      "DM_NAME": "Canabacoa"
+    },
+    {
+      "DM_ID": "250803",
+      "DM_NAME": "Canabacoa (D. M.)"
+    },
+    {
+      "DM_ID": "250901",
+      "DM_NAME": "Sabana Iglesia"
+    },
+    {
+      "DM_ID": "251001",
+      "DM_NAME": "Baitoa"
+    },
+    {
+      "DM_ID": "260101",
+      "DM_NAME": "San Ignacio De Sabaneta"
+    },
+    {
+      "DM_ID": "260201",
+      "DM_NAME": "Villa Los Almácigos"
+    },
+    {
+      "DM_ID": "260301",
+      "DM_NAME": "Monción"
+    },
+    {
+      "DM_ID": "270101",
+      "DM_NAME": "Mao"
+    },
+    {
+      "DM_ID": "270102",
+      "DM_NAME": "Amina"
+    },
+    {
+      "DM_ID": "270102",
+      "DM_NAME": "Amina (D. M.)"
+    },
+    {
+      "DM_ID": "270103",
+      "DM_NAME": "Jaibón (Pueblo Nuevo)"
+    },
+    {
+      "DM_ID": "270103",
+      "DM_NAME": "Jaibón (Pueblo Nuevo) (D. M.)"
+    },
+    {
+      "DM_ID": "270103",
+      "DM_NAME": "Jaibón Pueblo Nuevo"
+    },
+    {
+      "DM_ID": "270103",
+      "DM_NAME": "Pueblo Nuevo"
+    },
+    {
+      "DM_ID": "270104",
+      "DM_NAME": "Guatapanal"
+    },
+    {
+      "DM_ID": "270104",
+      "DM_NAME": "Guatapanal (D. M.)"
+    },
+    {
+      "DM_ID": "270201",
+      "DM_NAME": "Esperanza"
+    },
+    {
+      "DM_ID": "270202",
+      "DM_NAME": "Maizal"
+    },
+    {
+      "DM_ID": "270202",
+      "DM_NAME": "Maizal (D. M.)"
+    },
+    {
+      "DM_ID": "270203",
+      "DM_NAME": "Jicomé"
+    },
+    {
+      "DM_ID": "270203",
+      "DM_NAME": "Jicomé (D. M.)"
+    },
+    {
+      "DM_ID": "270204",
+      "DM_NAME": "Boca De Mao"
+    },
+    {
+      "DM_ID": "270204",
+      "DM_NAME": "Boca De Mao (D. M.)"
+    },
+    {
+      "DM_ID": "270205",
+      "DM_NAME": "Paradero"
+    },
+    {
+      "DM_ID": "270205",
+      "DM_NAME": "Paradero (D. M.)"
+    },
+    {
+      "DM_ID": "270301",
+      "DM_NAME": "Laguna Salada"
+    },
+    {
+      "DM_ID": "270302",
+      "DM_NAME": "Jaibón"
+    },
+    {
+      "DM_ID": "270302",
+      "DM_NAME": "Jaibón (D. M.)"
+    },
+    {
+      "DM_ID": "270303",
+      "DM_NAME": "La Caya"
+    },
+    {
+      "DM_ID": "270303",
+      "DM_NAME": "La Caya (D. M.)"
+    },
+    {
+      "DM_ID": "270304",
+      "DM_NAME": "Cruce De Guayacanes (D. M)."
+    },
+    {
+      "DM_ID": "270304",
+      "DM_NAME": "Cruce de Guayacanes"
+    },
+    {
+      "DM_ID": "280101",
+      "DM_NAME": "Bonao"
+    },
+    {
+      "DM_ID": "280102",
+      "DM_NAME": "Sabana Del Puerto"
+    },
+    {
+      "DM_ID": "280102",
+      "DM_NAME": "Sabana Del Puerto (D. M.)"
+    },
+    {
+      "DM_ID": "280103",
+      "DM_NAME": "Juma Bejucal"
+    },
+    {
+      "DM_ID": "280103",
+      "DM_NAME": "Juma Bejucal (D. M.)"
+    },
+    {
+      "DM_ID": "280104",
+      "DM_NAME": "Arroyo Toro - Masipedro"
+    },
+    {
+      "DM_ID": "280104",
+      "DM_NAME": "Arroyo Toro - Masipedro (D. M.)"
+    },
+    {
+      "DM_ID": "280104",
+      "DM_NAME": "Arroyo Toro"
+    },
+    {
+      "DM_ID": "280104",
+      "DM_NAME": "Masipedro"
+    },
+    {
+      "DM_ID": "280105",
+      "DM_NAME": "Jayaco"
+    },
+    {
+      "DM_ID": "280105",
+      "DM_NAME": "Jayaco (D. M.)"
+    },
+    {
+      "DM_ID": "280106",
+      "DM_NAME": "La Salvia - Los Quemados"
+    },
+    {
+      "DM_ID": "280106",
+      "DM_NAME": "La Salvia - Los Quemados (D. M.)"
+    },
+    {
+      "DM_ID": "280106",
+      "DM_NAME": "La Salvia"
+    },
+    {
+      "DM_ID": "280106",
+      "DM_NAME": "Los Quemados"
+    },
+    {
+      "DM_ID": "280201",
+      "DM_NAME": "Maimón"
+    },
+    {
+      "DM_ID": "280301",
+      "DM_NAME": "Piedra Blanca"
+    },
+    {
+      "DM_ID": "280302",
+      "DM_NAME": "Villa De Sonador"
+    },
+    {
+      "DM_ID": "280302",
+      "DM_NAME": "Villa De Sonador (D. M.)"
+    },
+    {
+      "DM_ID": "280303",
+      "DM_NAME": "Juan Adrián"
+    },
+    {
+      "DM_ID": "280303",
+      "DM_NAME": "Juan Adrián (D. M.)"
+    },
+    {
+      "DM_ID": "290101",
+      "DM_NAME": "Monte Plata"
+    },
+    {
+      "DM_ID": "290102",
+      "DM_NAME": "Don Juan"
+    },
+    {
+      "DM_ID": "290102",
+      "DM_NAME": "Don Juan (D. M.)"
+    },
+    {
+      "DM_ID": "290103",
+      "DM_NAME": "Chirino"
+    },
+    {
+      "DM_ID": "290103",
+      "DM_NAME": "Chirino (D. M.)"
+    },
+    {
+      "DM_ID": "290104",
+      "DM_NAME": "Boyá"
+    },
+    {
+      "DM_ID": "290104",
+      "DM_NAME": "Boyá (D. M.)"
+    },
+    {
+      "DM_ID": "290201",
+      "DM_NAME": "Bayaguana"
+    },
+    {
+      "DM_ID": "290301",
+      "DM_NAME": "Sabana Grande De Boyá"
+    },
+    {
+      "DM_ID": "290302",
+      "DM_NAME": "Gonzalo"
+    },
+    {
+      "DM_ID": "290302",
+      "DM_NAME": "Gonzalo (D. M.)"
+    },
+    {
+      "DM_ID": "290303",
+      "DM_NAME": "Majagual"
+    },
+    {
+      "DM_ID": "290303",
+      "DM_NAME": "Majagual (D. M.)"
+    },
+    {
+      "DM_ID": "290401",
+      "DM_NAME": "Yamasá"
+    },
+    {
+      "DM_ID": "290402",
+      "DM_NAME": "Los Botados"
+    },
+    {
+      "DM_ID": "290402",
+      "DM_NAME": "Los Botados (D. M.)"
+    },
+    {
+      "DM_ID": "290403",
+      "DM_NAME": "Mamá Tingó"
+    },
+    {
+      "DM_ID": "290403",
+      "DM_NAME": "Mamá Tingó (D. M.)"
+    },
+    {
+      "DM_ID": "290501",
+      "DM_NAME": "Peralvillo"
+    },
+    {
+      "DM_ID": "300101",
+      "DM_NAME": "Hato Mayor"
+    },
+    {
+      "DM_ID": "300102",
+      "DM_NAME": "Yerba Buena"
+    },
+    {
+      "DM_ID": "300102",
+      "DM_NAME": "Yerba Buena (D. M.)"
+    },
+    {
+      "DM_ID": "300103",
+      "DM_NAME": "Mata Palacio"
+    },
+    {
+      "DM_ID": "300103",
+      "DM_NAME": "Mata Palacio (D. M.)"
+    },
+    {
+      "DM_ID": "300104",
+      "DM_NAME": "Guayabo Dulce"
+    },
+    {
+      "DM_ID": "300104",
+      "DM_NAME": "Guayabo Dulce (D. M.)"
+    },
+    {
+      "DM_ID": "300201",
+      "DM_NAME": "Sabana De La Mar"
+    },
+    {
+      "DM_ID": "300202",
+      "DM_NAME": "Elupina Cordero De Las Cañitas"
+    },
+    {
+      "DM_ID": "300202",
+      "DM_NAME": "Elupina Cordero De Las Cañitas (D. M.)"
+    },
+    {
+      "DM_ID": "300202",
+      "DM_NAME": "Elupina Cordero"
+    },
+    {
+      "DM_ID": "300202",
+      "DM_NAME": "Las Cañitas"
+    },
+    {
+      "DM_ID": "300301",
+      "DM_NAME": "El Valle"
+    },
+    {
+      "DM_ID": "310101",
+      "DM_NAME": "San José De Ocoa"
+    },
+    {
+      "DM_ID": "310102",
+      "DM_NAME": "La Ciénaga"
+    },
+    {
+      "DM_ID": "310102",
+      "DM_NAME": "La Ciénaga (D. M.)"
+    },
+    {
+      "DM_ID": "310103",
+      "DM_NAME": "Nizao - Las Auyamas"
+    },
+    {
+      "DM_ID": "310103",
+      "DM_NAME": "Nizao - Las Auyamas (D. M.)"
+    },
+    {
+      "DM_ID": "310103",
+      "DM_NAME": "Nizao Las Auyamas"
+    },
+    {
+      "DM_ID": "310103",
+      "DM_NAME": "Las Auyamas"
+    },
+    {
+      "DM_ID": "310104",
+      "DM_NAME": "El Pinar"
+    },
+    {
+      "DM_ID": "310104",
+      "DM_NAME": "El Pinar (D. M.)"
+    },
+    {
+      "DM_ID": "310105",
+      "DM_NAME": "El Naranjal"
+    },
+    {
+      "DM_ID": "310105",
+      "DM_NAME": "El Naranjal (D. M.)"
+    },
+    {
+      "DM_ID": "310201",
+      "DM_NAME": "Sabana Larga"
+    },
+    {
+      "DM_ID": "310301",
+      "DM_NAME": "Rancho Arriba"
+    },
+    {
+      "DM_ID": "320101",
+      "DM_NAME": "Santo Domingo Este"
+    },
+    {
+      "DM_ID": "320102",
+      "DM_NAME": "San Luis"
+    },
+    {
+      "DM_ID": "320102",
+      "DM_NAME": "San Luis (D. M.)"
+    },
+    {
+      "DM_ID": "320201",
+      "DM_NAME": "Santo Domingo Oeste"
+    },
+    {
+      "DM_ID": "320301",
+      "DM_NAME": "Santo Domingo Norte"
+    },
+    {
+      "DM_ID": "320302",
+      "DM_NAME": "La Victoria"
+    },
+    {
+      "DM_ID": "320302",
+      "DM_NAME": "La Victoria (D. M.)"
+    },
+    {
+      "DM_ID": "320401",
+      "DM_NAME": "Boca Chica"
+    },
+    {
+      "DM_ID": "320402",
+      "DM_NAME": "La Caleta"
+    },
+    {
+      "DM_ID": "320402",
+      "DM_NAME": "La Caleta (D. M.)"
+    },
+    {
+      "DM_ID": "320501",
+      "DM_NAME": "San Antonio De Guerra"
+    },
+    {
+      "DM_ID": "320502",
+      "DM_NAME": "Hato Viejo"
+    },
+    {
+      "DM_ID": "320502",
+      "DM_NAME": "Hato Viejo (D. M.)"
+    },
+    {
+      "DM_ID": "320601",
+      "DM_NAME": "Los Alcarrizos"
+    },
+    {
+      "DM_ID": "320602",
+      "DM_NAME": "Palmarejo-Villa Linda"
+    },
+    {
+      "DM_ID": "320602",
+      "DM_NAME": "Palmarejo-Villa Linda (D. M.)"
+    },
+    {
+      "DM_ID": "320602",
+      "DM_NAME": "Palmarejo"
+    },
+    {
+      "DM_ID": "320602",
+      "DM_NAME": "Villa Linda"
+    },
+    {
+      "DM_ID": "320603",
+      "DM_NAME": "Pantoja"
+    },
+    {
+      "DM_ID": "320603",
+      "DM_NAME": "Pantoja (D. M.)"
+    },
+    {
+      "DM_ID": "320701",
+      "DM_NAME": "Pedro Brand"
+    },
+    {
+      "DM_ID": "320702",
+      "DM_NAME": "La Guáyiga"
+    },
+    {
+      "DM_ID": "320702",
+      "DM_NAME": "La Guáyiga (D. M.)"
+    },
+    {
+      "DM_ID": "320703",
+      "DM_NAME": "La Cuaba"
+    },
+    {
+      "DM_ID": "320703",
+      "DM_NAME": "La Cuaba (D. M.)"
+    }
+  ]
+}

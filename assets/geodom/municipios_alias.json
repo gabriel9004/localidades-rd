@@ -1,0 +1,724 @@
+{
+  "metadata": {
+    "title": "Listado de alias de los municipios de la República Dominicana",
+    "description": "Este archivo contiene un listado de los municipios de la República Dominicana junto con sus alias y códigos.",
+    "author": "Daniel E. de la Rosa",
+    "source": "Datos curados a partir de la Division Territorial 2021 (ONE) y la Ley 345-22",
+    "dateCreated": "2025-08-20",
+    "dateModified": "2025-08-20",
+    "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+    "tags": [
+      "municipios",
+      "alias",
+      "república dominicana"
+    ],
+    "spatialCoverage": "República Dominicana",
+    "temporalCoverage": "2025 - Presente"
+  },
+  "data": [
+    {
+      "MUN_ID": "0000",
+      "MUN_NAME": "_NA_"
+    },
+    {
+      "MUN_ID": "0101",
+      "MUN_NAME": "Santo Domingo de Guzmán"
+    },
+    {
+      "MUN_ID": "0101",
+      "MUN_NAME": "Distrito Nacional"
+    },
+    {
+      "MUN_ID": "0201",
+      "MUN_NAME": "Azua"
+    },
+    {
+      "MUN_ID": "0201",
+      "MUN_NAME": "Azua de Compostela"
+    },
+    {
+      "MUN_ID": "0202",
+      "MUN_NAME": "Las Charcas"
+    },
+    {
+      "MUN_ID": "0203",
+      "MUN_NAME": "Las Yayas de Viajama"
+    },
+    {
+      "MUN_ID": "0203",
+      "MUN_NAME": "Las Yayas"
+    },
+    {
+      "MUN_ID": "0204",
+      "MUN_NAME": "Padre Las Casas"
+    },
+    {
+      "MUN_ID": "0205",
+      "MUN_NAME": "Peralta"
+    },
+    {
+      "MUN_ID": "0206",
+      "MUN_NAME": "Sabana Yegua"
+    },
+    {
+      "MUN_ID": "0207",
+      "MUN_NAME": "Pueblo Viejo"
+    },
+    {
+      "MUN_ID": "0208",
+      "MUN_NAME": "Tábara Arriba"
+    },
+    {
+      "MUN_ID": "0209",
+      "MUN_NAME": "Guayabal"
+    },
+    {
+      "MUN_ID": "0210",
+      "MUN_NAME": "Estebanía"
+    },
+    {
+      "MUN_ID": "0301",
+      "MUN_NAME": "Neiba"
+    },
+    {
+      "MUN_ID": "0302",
+      "MUN_NAME": "Galván"
+    },
+    {
+      "MUN_ID": "0303",
+      "MUN_NAME": "Tamayo"
+    },
+    {
+      "MUN_ID": "0304",
+      "MUN_NAME": "Villa Jaragua"
+    },
+    {
+      "MUN_ID": "0305",
+      "MUN_NAME": "Los Ríos"
+    },
+    {
+      "MUN_ID": "0401",
+      "MUN_NAME": "Barahona"
+    },
+    {
+      "MUN_ID": "0402",
+      "MUN_NAME": "Cabral"
+    },
+    {
+      "MUN_ID": "0403",
+      "MUN_NAME": "Enriquillo"
+    },
+    {
+      "MUN_ID": "0404",
+      "MUN_NAME": "Paraíso"
+    },
+    {
+      "MUN_ID": "0405",
+      "MUN_NAME": "Vicente Noble"
+    },
+    {
+      "MUN_ID": "0406",
+      "MUN_NAME": "El Peñón"
+    },
+    {
+      "MUN_ID": "0407",
+      "MUN_NAME": "La Ciénaga"
+    },
+    {
+      "MUN_ID": "0408",
+      "MUN_NAME": "Fundación"
+    },
+    {
+      "MUN_ID": "0409",
+      "MUN_NAME": "Las Salinas"
+    },
+    {
+      "MUN_ID": "0409",
+      "MUN_NAME": "Salinas"
+    },
+    {
+      "MUN_ID": "0410",
+      "MUN_NAME": "Polo"
+    },
+    {
+      "MUN_ID": "0411",
+      "MUN_NAME": "Jaquimeyes"
+    },
+    {
+      "MUN_ID": "0501",
+      "MUN_NAME": "Dajabón"
+    },
+    {
+      "MUN_ID": "0502",
+      "MUN_NAME": "Loma de Cabrera"
+    },
+    {
+      "MUN_ID": "0503",
+      "MUN_NAME": "Partido"
+    },
+    {
+      "MUN_ID": "0504",
+      "MUN_NAME": "Restauración"
+    },
+    {
+      "MUN_ID": "0505",
+      "MUN_NAME": "El Pino"
+    },
+    {
+      "MUN_ID": "0601",
+      "MUN_NAME": "San Francisco de Macorís"
+    },
+    {
+      "MUN_ID": "0601",
+      "MUN_NAME": "Duarte"
+    },
+    {
+      "MUN_ID": "0602",
+      "MUN_NAME": "Arenoso"
+    },
+    {
+      "MUN_ID": "0603",
+      "MUN_NAME": "Castillo"
+    },
+    {
+      "MUN_ID": "0604",
+      "MUN_NAME": "Pimentel"
+    },
+    {
+      "MUN_ID": "0605",
+      "MUN_NAME": "Villa Riva"
+    },
+    {
+      "MUN_ID": "0606",
+      "MUN_NAME": "Las Guáranas"
+    },
+    {
+      "MUN_ID": "0607",
+      "MUN_NAME": "Eugenio María de Hostos"
+    },
+    {
+      "MUN_ID": "0607",
+      "MUN_NAME": "Hostos"
+    },
+    {
+      "MUN_ID": "0701",
+      "MUN_NAME": "Comendador"
+    },
+    {
+      "MUN_ID": "0702",
+      "MUN_NAME": "Bánica"
+    },
+    {
+      "MUN_ID": "0703",
+      "MUN_NAME": "El Llano"
+    },
+    {
+      "MUN_ID": "0704",
+      "MUN_NAME": "Hondo Valle"
+    },
+    {
+      "MUN_ID": "0705",
+      "MUN_NAME": "Pedro Santana"
+    },
+    {
+      "MUN_ID": "0706",
+      "MUN_NAME": "Juan Santiago"
+    },
+    {
+      "MUN_ID": "0801",
+      "MUN_NAME": "El Seibo"
+    },
+    {
+      "MUN_ID": "0802",
+      "MUN_NAME": "Miches"
+    },
+    {
+      "MUN_ID": "0901",
+      "MUN_NAME": "Moca"
+    },
+    {
+      "MUN_ID": "0902",
+      "MUN_NAME": "Cayetano Germosén"
+    },
+    {
+      "MUN_ID": "0903",
+      "MUN_NAME": "Gaspar Hernández"
+    },
+    {
+      "MUN_ID": "0904",
+      "MUN_NAME": "Jamao al Norte"
+    },
+    {
+      "MUN_ID": "0905",
+      "MUN_NAME": "San Víctor"
+    },
+    {
+      "MUN_ID": "1001",
+      "MUN_NAME": "Jimaní"
+    },
+    {
+      "MUN_ID": "1002",
+      "MUN_NAME": "Duvergé"
+    },
+    {
+      "MUN_ID": "1003",
+      "MUN_NAME": "La Descubierta"
+    },
+    {
+      "MUN_ID": "1004",
+      "MUN_NAME": "Postrer Río"
+    },
+    {
+      "MUN_ID": "1005",
+      "MUN_NAME": "Cristóbal"
+    },
+    {
+      "MUN_ID": "1006",
+      "MUN_NAME": "Mella"
+    },
+    {
+      "MUN_ID": "1101",
+      "MUN_NAME": "Higüey"
+    },
+    {
+      "MUN_ID": "1102",
+      "MUN_NAME": "San Rafael del Yuma"
+    },
+    {
+      "MUN_ID": "1201",
+      "MUN_NAME": "La Romana"
+    },
+    {
+      "MUN_ID": "1202",
+      "MUN_NAME": "Guaymate"
+    },
+    {
+      "MUN_ID": "1203",
+      "MUN_NAME": "Villa Hermosa"
+    },
+    {
+      "MUN_ID": "1301",
+      "MUN_NAME": "La Vega"
+    },
+    {
+      "MUN_ID": "1301",
+      "MUN_NAME": "La Concepción de La Vega"
+    },
+    {
+      "MUN_ID": "1302",
+      "MUN_NAME": "Constanza"
+    },
+    {
+      "MUN_ID": "1303",
+      "MUN_NAME": "Jarabacoa"
+    },
+    {
+      "MUN_ID": "1304",
+      "MUN_NAME": "Jima Abajo"
+    },
+    {
+      "MUN_ID": "1401",
+      "MUN_NAME": "Nagua"
+    },
+    {
+      "MUN_ID": "1402",
+      "MUN_NAME": "Cabrera"
+    },
+    {
+      "MUN_ID": "1403",
+      "MUN_NAME": "El Factor"
+    },
+    {
+      "MUN_ID": "1404",
+      "MUN_NAME": "Río San Juan"
+    },
+    {
+      "MUN_ID": "1501",
+      "MUN_NAME": "Monte Cristi"
+    },
+    {
+      "MUN_ID": "1502",
+      "MUN_NAME": "Castañuelas"
+    },
+    {
+      "MUN_ID": "1503",
+      "MUN_NAME": "Guayubín"
+    },
+    {
+      "MUN_ID": "1504",
+      "MUN_NAME": "Las Matas de Santa Cruz"
+    },
+    {
+      "MUN_ID": "1504",
+      "MUN_NAME": "Las Matas"
+    },
+    {
+      "MUN_ID": "1505",
+      "MUN_NAME": "Pepillo Salcedo"
+    },
+    {
+      "MUN_ID": "1506",
+      "MUN_NAME": "Villa Vásquez"
+    },
+    {
+      "MUN_ID": "1601",
+      "MUN_NAME": "Pedernales"
+    },
+    {
+      "MUN_ID": "1602",
+      "MUN_NAME": "Oviedo"
+    },
+    {
+      "MUN_ID": "1701",
+      "MUN_NAME": "Baní"
+    },
+    {
+      "MUN_ID": "1702",
+      "MUN_NAME": "Nizao"
+    },
+    {
+      "MUN_ID": "1703",
+      "MUN_NAME": "Matanzas"
+    },
+    {
+      "MUN_ID": "1801",
+      "MUN_NAME": "Puerto Plata"
+    },
+    {
+      "MUN_ID": "1802",
+      "MUN_NAME": "Altamira"
+    },
+    {
+      "MUN_ID": "1803",
+      "MUN_NAME": "Guananico"
+    },
+    {
+      "MUN_ID": "1804",
+      "MUN_NAME": "Imbert"
+    },
+    {
+      "MUN_ID": "1805",
+      "MUN_NAME": "Los Hidalgos"
+    },
+    {
+      "MUN_ID": "1806",
+      "MUN_NAME": "Luperón"
+    },
+    {
+      "MUN_ID": "1807",
+      "MUN_NAME": "Sosúa"
+    },
+    {
+      "MUN_ID": "1808",
+      "MUN_NAME": "Villa Isabela"
+    },
+    {
+      "MUN_ID": "1809",
+      "MUN_NAME": "Villa Montellano"
+    },
+    {
+      "MUN_ID": "1901",
+      "MUN_NAME": "Salcedo"
+    },
+    {
+      "MUN_ID": "1902",
+      "MUN_NAME": "Tenares"
+    },
+    {
+      "MUN_ID": "1903",
+      "MUN_NAME": "Villa Tapia"
+    },
+    {
+      "MUN_ID": "2001",
+      "MUN_NAME": "Samaná"
+    },
+    {
+      "MUN_ID": "2001",
+      "MUN_NAME": "Santa Barbara de Samaná"
+    },
+    {
+      "MUN_ID": "2002",
+      "MUN_NAME": "Sánchez"
+    },
+    {
+      "MUN_ID": "2003",
+      "MUN_NAME": "Las Terrenas"
+    },
+    {
+      "MUN_ID": "2101",
+      "MUN_NAME": "San Cristóbal"
+    },
+    {
+      "MUN_ID": "2102",
+      "MUN_NAME": "Sabana Grande de Palenque"
+    },
+    {
+      "MUN_ID": "2102",
+      "MUN_NAME": "Palenque"
+    },
+    {
+      "MUN_ID": "2103",
+      "MUN_NAME": "Bajos de Haina"
+    },
+    {
+      "MUN_ID": "2103",
+      "MUN_NAME": "Haina"
+    },
+    {
+      "MUN_ID": "2104",
+      "MUN_NAME": "Cambita Garabitos"
+    },
+    {
+      "MUN_ID": "2105",
+      "MUN_NAME": "Villa Altagracia"
+    },
+    {
+      "MUN_ID": "2106",
+      "MUN_NAME": "Yaguate"
+    },
+    {
+      "MUN_ID": "2107",
+      "MUN_NAME": "San Gregorio de Nigua"
+    },
+    {
+      "MUN_ID": "2108",
+      "MUN_NAME": "Los Cacaos"
+    },
+    {
+      "MUN_ID": "2201",
+      "MUN_NAME": "San Juan"
+    },
+    {
+      "MUN_ID": "2201",
+      "MUN_NAME": "San Juan de la Maguana"
+    },
+    {
+      "MUN_ID": "2202",
+      "MUN_NAME": "Bohechío"
+    },
+    {
+      "MUN_ID": "2203",
+      "MUN_NAME": "El Cercado"
+    },
+    {
+      "MUN_ID": "2204",
+      "MUN_NAME": "Juan de Herrera"
+    },
+    {
+      "MUN_ID": "2205",
+      "MUN_NAME": "Las Matas de Farfán"
+    },
+    {
+      "MUN_ID": "2206",
+      "MUN_NAME": "Vallejuelo"
+    },
+    {
+      "MUN_ID": "2301",
+      "MUN_NAME": "San Pedro de Macorís"
+    },
+    {
+      "MUN_ID": "2302",
+      "MUN_NAME": "Los Llanos"
+    },
+    {
+      "MUN_ID": "2302",
+      "MUN_NAME": "San José de los Llanos"
+    },
+    {
+      "MUN_ID": "2303",
+      "MUN_NAME": "Ramón Santana"
+    },
+    {
+      "MUN_ID": "2304",
+      "MUN_NAME": "Consuelo"
+    },
+    {
+      "MUN_ID": "2305",
+      "MUN_NAME": "Quisqueya"
+    },
+    {
+      "MUN_ID": "2306",
+      "MUN_NAME": "Guayacanes"
+    },
+    {
+      "MUN_ID": "2401",
+      "MUN_NAME": "Cotuí"
+    },
+    {
+      "MUN_ID": "2402",
+      "MUN_NAME": "Cevicos"
+    },
+    {
+      "MUN_ID": "2403",
+      "MUN_NAME": "Fantino"
+    },
+    {
+      "MUN_ID": "2404",
+      "MUN_NAME": "Villa La Mata"
+    },
+    {
+      "MUN_ID": "2404",
+      "MUN_NAME": "La Mata"
+    },
+    {
+      "MUN_ID": "2501",
+      "MUN_NAME": "Santiago"
+    },
+    {
+      "MUN_ID": "2501",
+      "MUN_NAME": "Santiago de los Caballeros"
+    },
+    {
+      "MUN_ID": "2502",
+      "MUN_NAME": "Bisonó"
+    },
+    {
+      "MUN_ID": "2502",
+      "MUN_NAME": "Villa Bisonó"
+    },
+    {
+      "MUN_ID": "2503",
+      "MUN_NAME": "Jánico"
+    },
+    {
+      "MUN_ID": "2504",
+      "MUN_NAME": "Licey al Medio"
+    },
+    {
+      "MUN_ID": "2505",
+      "MUN_NAME": "San José de las Matas"
+    },
+    {
+      "MUN_ID": "2506",
+      "MUN_NAME": "Tamboril"
+    },
+    {
+      "MUN_ID": "2507",
+      "MUN_NAME": "Villa González"
+    },
+    {
+      "MUN_ID": "2508",
+      "MUN_NAME": "Puñal"
+    },
+    {
+      "MUN_ID": "2509",
+      "MUN_NAME": "Sabana Iglesia"
+    },
+    {
+      "MUN_ID": "2510",
+      "MUN_NAME": "Baitoa"
+    },
+    {
+      "MUN_ID": "2601",
+      "MUN_NAME": "San Ignacio de Sabaneta"
+    },
+    {
+      "MUN_ID": "2602",
+      "MUN_NAME": "Villa Los Almácigos"
+    },
+    {
+      "MUN_ID": "2603",
+      "MUN_NAME": "Monción"
+    },
+    {
+      "MUN_ID": "2701",
+      "MUN_NAME": "Mao"
+    },
+    {
+      "MUN_ID": "2701",
+      "MUN_NAME": "Santa Cruz de Mao"
+    },
+    {
+      "MUN_ID": "2702",
+      "MUN_NAME": "Esperanza"
+    },
+    {
+      "MUN_ID": "2703",
+      "MUN_NAME": "Laguna Salada"
+    },
+    {
+      "MUN_ID": "2801",
+      "MUN_NAME": "Bonao"
+    },
+    {
+      "MUN_ID": "2802",
+      "MUN_NAME": "Maimón"
+    },
+    {
+      "MUN_ID": "2803",
+      "MUN_NAME": "Piedra Blanca"
+    },
+    {
+      "MUN_ID": "2901",
+      "MUN_NAME": "Monte Plata"
+    },
+    {
+      "MUN_ID": "2902",
+      "MUN_NAME": "Bayaguana"
+    },
+    {
+      "MUN_ID": "2903",
+      "MUN_NAME": "Sabana Grande de Boyá"
+    },
+    {
+      "MUN_ID": "2904",
+      "MUN_NAME": "Yamasá"
+    },
+    {
+      "MUN_ID": "2905",
+      "MUN_NAME": "Peralvillo"
+    },
+    {
+      "MUN_ID": "3001",
+      "MUN_NAME": "Hato Mayor"
+    },
+    {
+      "MUN_ID": "3002",
+      "MUN_NAME": "Sabana de la Mar"
+    },
+    {
+      "MUN_ID": "3003",
+      "MUN_NAME": "El Valle"
+    },
+    {
+      "MUN_ID": "3101",
+      "MUN_NAME": "San José de Ocoa"
+    },
+    {
+      "MUN_ID": "3102",
+      "MUN_NAME": "Sabana Larga"
+    },
+    {
+      "MUN_ID": "3103",
+      "MUN_NAME": "Rancho Arriba"
+    },
+    {
+      "MUN_ID": "3201",
+      "MUN_NAME": "Santo Domingo Este"
+    },
+    {
+      "MUN_ID": "3202",
+      "MUN_NAME": "Santo Domingo Oeste"
+    },
+    {
+      "MUN_ID": "3203",
+      "MUN_NAME": "Santo Domingo Norte"
+    },
+    {
+      "MUN_ID": "3204",
+      "MUN_NAME": "Boca Chica"
+    },
+    {
+      "MUN_ID": "3205",
+      "MUN_NAME": "San Antonio de Guerra"
+    },
+    {
+      "MUN_ID": "3206",
+      "MUN_NAME": "Los Alcarrizos"
+    },
+    {
+      "MUN_ID": "3207",
+      "MUN_NAME": "Pedro Brand"
+    }
+  ]
+}

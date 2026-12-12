@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "title": "Listado de alias de las provincias de la República Dominicana",
+    "description": "Este archivo contiene un listado de las provincias de la República Dominicana junto con sus alias y códigos.",
+    "author": "Daniel E. de la Rosa",
+    "source": "Datos curados a partir de la Division Territorial 2021 (ONE) y la Ley 345-22",
+    "dateCreated": "2025-07-21",
+    "dateModified": "2025-07-24",
+    "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+    "tags": [
+      "provincias",
+      "alias",
+      "república dominicana"
+    ],
+    "spatialCoverage": "República Dominicana",
+    "temporalCoverage": "2025 - Presente"
+  },
+  "data": [
+    {
+      "PROV_ID": "00",
+      "PROV_CODE": "NA",
+      "PROV_NAME": "_NA_"
+    },
+    {
+      "PROV_ID": "01",
+      "PROV_CODE": "DN",
+      "PROV_NAME": "Distrito Nacional"
+    },
+    {
+      "PROV_ID": "02",
+      "PROV_CODE": "AZU",
+      "PROV_NAME": "Azua"
+    },
+    {
+      "PROV_ID": "02",
+      "PROV_CODE": "AZU",
+      "PROV_NAME": "Azua de Compostela"
+    },
+    {
+      "PROV_ID": "03",
+      "PROV_CODE": "BAH",
+      "PROV_NAME": "Bahoruco"
+    },
+    {
+      "PROV_ID": "03",
+      "PROV_CODE": "BAH",
+      "PROV_NAME": "Baoruco"
+    },
+    {
+      "PROV_ID": "04",
+      "PROV_CODE": "BAR",
+      "PROV_NAME": "Barahona"
+    },
+    {
+      "PROV_ID": "05",
+      "PROV_CODE": "DAJ",
+      "PROV_NAME": "Dajabón"
+    },
+    {
+      "PROV_ID": "06",
+      "PROV_CODE": "DUA",
+      "PROV_NAME": "Duarte"
+    },
+    {
+      "PROV_ID": "07",
+      "PROV_CODE": "EP",
+      "PROV_NAME": "Elías Piña"
+    },
+    {
+      "PROV_ID": "08",
+      "PROV_CODE": "ES",
+      "PROV_NAME": "El Seibo"
+    },
+    {
+      "PROV_ID": "08",
+      "PROV_CODE": "ES",
+      "PROV_NAME": "El Seybo"
+    },
+    {
+      "PROV_ID": "09",
+      "PROV_CODE": "ESP",
+      "PROV_NAME": "Espaillat"
+    },
+    {
+      "PROV_ID": "10",
+      "PROV_CODE": "IND",
+      "PROV_NAME": "Independencia"
+    },
+    {
+      "PROV_ID": "11",
+      "PROV_CODE": "LA",
+      "PROV_NAME": "La Altagracia"
+    },
+    {
+      "PROV_ID": "12",
+      "PROV_CODE": "LR",
+      "PROV_NAME": "La Romana"
+    },
+    {
+      "PROV_ID": "13",
+      "PROV_CODE": "LV",
+      "PROV_NAME": "La Vega"
+    },
+    {
+      "PROV_ID": "14",
+      "PROV_CODE": "MTS",
+      "PROV_NAME": "María Trinidad Sánchez"
+    },
+    {
+      "PROV_ID": "15",
+      "PROV_CODE": "MC",
+      "PROV_NAME": "Monte Cristi"
+    },
+    {
+      "PROV_ID": "15",
+      "PROV_CODE": "MC",
+      "PROV_NAME": "Montecristi"
+    },
+    {
+      "PROV_ID": "16",
+      "PROV_CODE": "PED",
+      "PROV_NAME": "Pedernales"
+    },
+    {
+      "PROV_ID": "17",
+      "PROV_CODE": "PER",
+      "PROV_NAME": "Peravia"
+    },
+    {
+      "PROV_ID": "18",
+      "PROV_CODE": "PP",
+      "PROV_NAME": "Puerto Plata"
+    },
+    {
+      "PROV_ID": "19",
+      "PROV_CODE": "HMI",
+      "PROV_NAME": "Hermanas Mirabal"
+    },
+    {
+      "PROV_ID": "19",
+      "PROV_CODE": "SAL",
+      "PROV_NAME": "Salcedo"
+    },
+    {
+      "PROV_ID": "20",
+      "PROV_CODE": "SAM",
+      "PROV_NAME": "Samaná"
+    },
+    {
+      "PROV_ID": "21",
+      "PROV_CODE": "SC",
+      "PROV_NAME": "San Cristóbal"
+    },
+    {
+      "PROV_ID": "22",
+      "PROV_CODE": "SJ",
+      "PROV_NAME": "San Juan"
+    },
+    {
+      "PROV_ID": "22",
+      "PROV_CODE": "SJ",
+      "PROV_NAME": "San Juan de la Maguana"
+    },
+    {
+      "PROV_ID": "23",
+      "PROV_CODE": "SPM",
+      "PROV_NAME": "San Pedro de Macorís"
+    },
+    {
+      "PROV_ID": "24",
+      "PROV_CODE": "SRA",
+      "PROV_NAME": "Sánchez Ramírez"
+    },
+    {
+      "PROV_ID": "25",
+      "PROV_CODE": "SAN",
+      "PROV_NAME": "Santiago"
+    },
+    {
+      "PROV_ID": "25",
+      "PROV_CODE": "SAN",
+      "PROV_NAME": "Santiago de los Caballeros"
+    },
+    {
+      "PROV_ID": "26",
+      "PROV_CODE": "SRO",
+      "PROV_NAME": "Santiago Rodríguez"
+    },
+    {
+      "PROV_ID": "27",
+      "PROV_CODE": "VAL",
+      "PROV_NAME": "Valverde"
+    },
+    {
+      "PROV_ID": "28",
+      "PROV_CODE": "MN",
+      "PROV_NAME": "Monseñor Nouel"
+    },
+    {
+      "PROV_ID": "29",
+      "PROV_CODE": "MP",
+      "PROV_NAME": "Monte Plata"
+    },
+    {
+      "PROV_ID": "30",
+      "PROV_CODE": "HMA",
+      "PROV_NAME": "Hato Mayor"
+    },
+    {
+      "PROV_ID": "31",
+      "PROV_CODE": "SJO",
+      "PROV_NAME": "San José de Ocoa"
+    },
+    {
+      "PROV_ID": "32",
+      "PROV_CODE": "SD",
+      "PROV_NAME": "Santo Domingo"
+    }
+  ]
+}
